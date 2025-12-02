@@ -1,0 +1,819 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AttackTree>
+	<AttackNode>
+		<ID>0</ID>
+		<NodeType>Root</NodeType>
+		<Name>Compromise CAN-Bus.</Name>
+		<Description>CAN Injection attack to gain physical access to Toyota RAV4 car</Description>
+		<Feasibility>0.514634472</Feasibility>
+		<Gate>AND</Gate>
+		<AV>0.85</AV>
+		<AC>0.44</AC>
+		<PR>0.27</PR>
+		<UI>0.62</UI>
+		<Parent>None</Parent>
+		<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+		<ACHistory>(0.35,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+		<PRHistory>(0.27,0),(0.27,30),(0.27,60),(0.85,90)</PRHistory>
+		<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+		<AttackNode>
+			<ID>1</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Physical Access</Name>
+			<Description>Gain Physical Access to Vehicle.</Description>
+			<Feasibility>0.12109046400000002</Feasibility>
+			<Gate>AND</Gate>
+			<AV>0.2</AV>
+			<AC>0.44</AC>
+			<PR>0.27</PR>
+			<UI>0.62</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.2,0),(0.2,30),(0.2,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.35,0),(0.44,30),(0.44,60),(0.77,90)</ACHistory>
+			<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.85,90)</PRHistory>
+			<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+			<AttackNode>
+				<ID>1.1</ID>
+				<NodeType>Leaf</NodeType>
+				<Name>Bypass Physical Security</Name>
+				<Description>Bypass physical security (e.g., break into the vehicle).</Description>
+				<Feasibility>0.12109046400000002</Feasibility>
+				<Gate />
+				<AV>0.2</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>1</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.2,60),(0.55,90)</AVHistory>
+				<ACHistory>(0.61,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+			</AttackNode>
+			<AttackNode>
+				<ID>1.2</ID>
+				<NodeType>Leaf</NodeType>
+				<Name>Access Headlight</Name>
+				<Description>Access the Headlight Connector Behind the Bumper.</Description>
+				<Feasibility>0.12109046400000002</Feasibility>
+				<Gate />
+				<AV>0.2</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>1</Parent>
+				<AVHistory>(0.2,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.85,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+			</AttackNode>
+			<AttackNode>
+				<ID>1.3</ID>
+				<NodeType>Leaf</NodeType>
+				<Name>Manipulate the Wiring</Name>
+				<Description>Manipulate the wiring without triggering an alarm.</Description>
+				<Feasibility>0.12109046400000002</Feasibility>
+				<Gate />
+				<AV>0.2</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>1</Parent>
+				<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.85,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+			</AttackNode>
+		</AttackNode>
+		<AttackNode>
+			<ID>2</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Deploy CAN Injector</Name>
+			<Description>Deploy CAN Injector.</Description>
+			<Feasibility>0.514634472</Feasibility>
+			<Gate>AND</Gate>
+			<AV>0.85</AV>
+			<AC>0.44</AC>
+			<PR>0.27</PR>
+			<UI>0.62</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.2,0),(0.85,30),(0.2,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+			<PRHistory>(0.85,0),(0.62,30),(0.85,60),(0.27,90)</PRHistory>
+			<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.85,90)</UIHistory>
+			<AttackNode>
+				<ID>2.1</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Connect the CAN Injector.</Name>
+				<Description>Connect the CAN Injector to the vehicle's CAN bus.</Description>
+				<Feasibility>0.12109046400000002</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.2</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.85,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				<AttackNode>
+					<ID>2.1.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Headlight Wiring</Name>
+					<Description>Connect the CAN Injector to CAN-Bus through Headlight Wiring.</Description>
+					<Feasibility>0.12109046400000002</Feasibility>
+					<Gate />
+					<AV>0.2</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.1</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.1.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>OBD-II Port</Name>
+					<Description>Connect to the OBD-II port to access the control CAN bus.</Description>
+					<Feasibility>0.12109046400000002</Feasibility>
+					<Gate />
+					<AV>0.2</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.1</Parent>
+					<AVHistory>(0.2,0),(0.2,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.85,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.1.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Other Vulnerable External Wiring</Name>
+					<Description>Access other vulnerable external wiring linked to the control CAN bus.</Description>
+					<Feasibility>0.12109046400000002</Feasibility>
+					<Gate />
+					<AV>0.2</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.1</Parent>
+					<AVHistory>(0.55,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>2.2</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>send CAN Frames to Control CAN-Bus.</Name>
+				<Description>Use the CAN injector to send CAN frames onto the control CAN bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>AND</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				<AttackNode>
+					<ID>2.2.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Send CAN Messages</Name>
+					<Description>Send CAN messages onto the bus.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.2</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.2.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Match CAN Traffic</Name>
+					<Description>Synchronize timing to match valid CAN traffic.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.2</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.2.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Avoid Triggering Anomalies</Name>
+					<Description>Bypass detection mechanisms, if present, to avoid triggering anomalies.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.2</Parent>
+					<AVHistory>(0.2,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>2.3</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Identify Critical ECUs on the CAN-Bus.</Name>
+				<Description>Identify Critical ECUs on the CAN-Bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.85,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				<AttackNode>
+					<ID>2.3.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Smart Key ECU</Name>
+					<Description>Identify smart key ECU.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.3</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.3.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Door Control ECU</Name>
+					<Description>Identify door control ECU.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.3</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.55,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.3.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Telematics ECU</Name>
+					<Description>Identify Telematics ECU.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.3</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.85,0),(0.85,30),(0.85,60),(0.27,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>2.4</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Impersonate the Target ECU.</Name>
+				<Description>Impersonate the target ECU.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.85,0),(0.27,30),(0.27,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				<AttackNode>
+					<ID>2.4.1</ID>
+					<NodeType>Intermediate</NodeType>
+					<Name>Impersonate the Smart key</Name>
+					<Description>Impersonate the smart key.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate>AND</Gate>
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.4</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.62,0),(0.27,30),(0.27,60),(0.27,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+					<AttackNode>
+						<ID>2.4.1.1</ID>
+						<NodeType>Leaf</NodeType>
+						<Name>Reverse-engineering</Name>
+						<Description>Reverse-engineer key validation protocol.</Description>
+						<Feasibility>0.514634472</Feasibility>
+						<Gate />
+						<AV>0.85</AV>
+						<AC>0.44</AC>
+						<PR>0.27</PR>
+						<UI>0.62</UI>
+						<Parent>2.4.1</Parent>
+						<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+						<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.44,90)</ACHistory>
+						<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.62,90)</PRHistory>
+						<UIHistory>(0.85,0),(0.62,30),(0.62,60),(0.62,90)</UIHistory>
+					</AttackNode>
+					<AttackNode>
+						<ID>2.4.1.2</ID>
+						<NodeType>Leaf</NodeType>
+						<Name>Send Validation Messages</Name>
+						<Description>Send Validation Messages.</Description>
+						<Feasibility>0.514634472</Feasibility>
+						<Gate />
+						<AV>0.85</AV>
+						<AC>0.44</AC>
+						<PR>0.27</PR>
+						<UI>0.62</UI>
+						<Parent>2.4.1</Parent>
+						<AVHistory>(0.55,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+						<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+						<PRHistory>(0.85,0),(0.62,30),(0.27,60),(0.62,90)</PRHistory>
+						<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+					</AttackNode>
+					<AttackNode>
+						<ID>2.4.1.3</ID>
+						<NodeType>Leaf</NodeType>
+						<Name>Avoid Triggering Alarms</Name>
+						<Description>Avoid triggering error responses from ECUs when sending validation messages.</Description>
+						<Feasibility>0.514634472</Feasibility>
+						<Gate />
+						<AV>0.85</AV>
+						<AC>0.44</AC>
+						<PR>0.27</PR>
+						<UI>0.62</UI>
+						<Parent>2.4.1</Parent>
+						<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+						<ACHistory>(0.44,0),(0.44,30),(0.44,60),(0.77,90)</ACHistory>
+						<PRHistory>(0.62,0),(0.62,30),(0.85,60),(0.62,90)</PRHistory>
+						<UIHistory>(0.85,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+					</AttackNode>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.4.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Impersonate the Parking brake</Name>
+					<Description>Impersonate the Parking brake.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>2.4</Parent>
+					<AVHistory>(0.55,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+		</AttackNode>
+		<AttackNode>
+			<ID>3</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Propagate to Other CAN-Buses</Name>
+			<Description>Exploit CAN communication to propagate messages to other CAN-buses.</Description>
+			<Feasibility>0.514634472</Feasibility>
+			<Gate>AND</Gate>
+			<AV>0.85</AV>
+			<AC>0.44</AC>
+			<PR>0.27</PR>
+			<UI>0.62</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.55,0),(0.85,30),(0.55,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+			<PRHistory>(0.27,0),(0.85,30),(0.85,60),(0.27,90)</PRHistory>
+			<UIHistory>(0.85,0),(0.85,30),(0.62,60),(0.62,90)</UIHistory>
+			<AttackNode>
+				<ID>3.1</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Send Forged CAN Messages</Name>
+				<Description>Send forged CAN messages across the control CAN bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>3</Parent>
+				<AVHistory>(0.85,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.62,0),(0.85,30),(0.62,60),(0.27,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>3.1.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Send Key Validation</Name>
+					<Description>Send key validation messages over the control CAN bus.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>3.1</Parent>
+					<AVHistory>(0.85,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.62,0),(0.85,30),(0.62,60),(0.27,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>3.1.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Forge Control Messages</Name>
+					<Description>Forge other essential control messages (e.g., door lock/unlock, telematics).</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>3.1</Parent>
+					<AVHistory>(0.55,0),(0.2,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>3.2</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Exploit Lack of Security</Name>
+				<Description>Exploit the lack of internal communication security to propagate messages.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>AND</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>3</Parent>
+				<AVHistory>(0.55,0),(0.85,30),(0.2,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.77,0),(0.44,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.85,0),(0.27,30),(0.85,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.85,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>3.2.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Copy CAN Messages from Control to Powertrain CAN-Bus</Name>
+					<Description>Utilize forwarding mechanisms to copy CAN frames from the control CAN bus to the powertrain CAN bus.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>3.2</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.55,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>3.2.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Avoid Detection</Name>
+					<Description>Avoid detection by ECUs monitoring communication on the buses.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>3.2</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>3.2.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Exploit vulnerabilities</Name>
+					<Description>Exploit any vulnerabilities in the ECU firmware to ensure messages are accepted.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>3.2</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+		</AttackNode>
+		<AttackNode>
+			<ID>4</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Compromise Different CAN-Buses</Name>
+			<Description>Compromise the ECUs on different CAN buses .</Description>
+			<Feasibility>0.514634472</Feasibility>
+			<Gate>OR</Gate>
+			<AV>0.85</AV>
+			<AC>0.44</AC>
+			<PR>0.27</PR>
+			<UI>0.62</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.2,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+			<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.85,90)</PRHistory>
+			<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+			<AttackNode>
+				<ID>4.1</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Compromise Engine ECU</Name>
+				<Description>Compromise the engine ECU on the powertrain CAN bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>AND</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>4</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>4.1.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Send Crafted CAN Messages</Name>
+					<Description>Send crafted CAN messages to deactivate the immobilizer.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.1</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.85,30),(0.62,60),(0.27,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.1.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Disable the Immobilizer</Name>
+					<Description>Exploit vulnerabilities in the ECU to disable immobilizer security features.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.1</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.27,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.1.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Bypass Security Controls</Name>
+					<Description>Bypass security controls in the powertrain CAN to prevent interference.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.1</Parent>
+					<AVHistory>(0.55,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.62,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>4.2</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Compromise Door ECU.</Name>
+				<Description>Compromise the door ECU on the control CAN bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>AND</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>4</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>4.2.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Send Forged CAN Messages</Name>
+					<Description>Send forged CAN messages to unlock the doors remotely.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.2</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.85,30),(0.27,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.2.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Unlock the door</Name>
+					<Description>Exploit vulnerabilities in the ECU to unlock the door.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.2</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.27,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.2.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Prevent Re-locking</Name>
+					<Description>Maintain control over the door locking system to prevent re-locking.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.2</Parent>
+					<AVHistory>(0.2,0),(0.85,30),(0.55,60),(0.55,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>4.3</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Compromise Hybrid ECU.</Name>
+				<Description>Compromise the hybrid battery/motor control on the powertrain CAN bus.</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>AND</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>4</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>4.3.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Manipulate Motor Control Messages</Name>
+					<Description>Manipulate battery/motor control messages to disable energy-saving features.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.3</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.3.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Send Forged CAN Messages</Name>
+					<Description>Send CAN messages to alter the behavior of the hybrid system (e.g., affecting speed or power distribution).</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.3</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.85,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>4.4</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Compromise ECUs on Autonomy CAN-Bus.</Name>
+				<Description>Compromise ECUs on the autonomy CAN bus .</Description>
+				<Feasibility>0.514634472</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.44</AC>
+				<PR>0.27</PR>
+				<UI>0.62</UI>
+				<Parent>4</Parent>
+				<AVHistory>(0.2,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.27,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				<AttackNode>
+					<ID>4.4.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Manipulate Radar ECU</Name>
+					<Description>Send forged messages to radar ECU to disable or manipulate sensor input.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.4</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.85,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.4.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Manipulate Forward-looking Camera ECU</Name>
+					<Description>Send manipulated commands to the forward-looking camera ECU.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.4</Parent>
+					<AVHistory>(0.2,0),(0.2,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.35,0),(0.44,30),(0.44,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.61,30),(0.27,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>4.4.3</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Manipulate Self-Parking ECU</Name>
+					<Description>Compromise the self-parking ECU to interfere with autonomous parking functionality.</Description>
+					<Feasibility>0.514634472</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.44</AC>
+					<PR>0.27</PR>
+					<UI>0.62</UI>
+					<Parent>4.4</Parent>
+					<AVHistory>(0.2,0),(0.2,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.44,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.85,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.62,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+		</AttackNode>
+	</AttackNode>
+</AttackTree>

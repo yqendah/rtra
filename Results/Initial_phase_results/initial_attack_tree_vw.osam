@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AttackTree>
+	<AttackNode>
+		<ID>0</ID>
+		<NodeType>Root</NodeType>
+		<Name>Perform DoS Attack and Spoof Volume Setting</Name>
+		<Description>Exploit a vulnerability to perform DoS and spoof volume commands in the vehicle.</Description>
+		<Feasibility>2.83525473</Feasibility>
+		<Gate>AND</Gate>
+		<AV>0.85</AV>
+		<AC>0.77</AC>
+		<PR>0.62</PR>
+		<UI>0.85</UI>
+		<Parent>None</Parent>
+		<AVHistory>(0.55,0),(0.62,30),(0.2,60),(0.85,90)</AVHistory>
+		<ACHistory>(0.44,0),(0.71,30),(0.77,60),(0.77,90)</ACHistory>
+		<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+		<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.85,90)</UIHistory>
+		<AttackNode>
+			<ID>1</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Gain Access to Vehicle's Network</Name>
+			<Description>Gain unauthorized access to the vehicle's internal network.</Description>
+			<Feasibility>2.83525473</Feasibility>
+			<Gate>OR</Gate>
+			<AV>0.85</AV>
+			<AC>0.77</AC>
+			<PR>0.62</PR>
+			<UI>0.85</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.44,0),(0.44,30),(0.44,60),(0.77,90)</ACHistory>
+			<PRHistory>(0.85,0),(0.62,30),(0.27,60),(0.62,90)</PRHistory>
+			<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+			<AttackNode>
+				<ID>1.1</ID>
+				<NodeType>Leaf</NodeType>
+				<Name>Physical Access to Vehicle Network</Name>
+				<Description>Gain physical access to the vehicle to connect to its internal network.</Description>
+				<Feasibility>0.38121072000000006</Feasibility>
+				<Gate />
+				<AV>0.2</AV>
+				<AC>0.44</AC>
+				<PR>0.62</PR>
+				<UI>0.85</UI>
+				<Parent>1</Parent>
+				<AVHistory>(0.2,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+			</AttackNode>
+			<AttackNode>
+				<ID>1.2</ID>
+				<NodeType>Leaf</NodeType>
+				<Name>Exploit Remote Access</Name>
+				<Description>Exploit a vulnerability to gain remote access to the vehicle's network.</Description>
+				<Feasibility>2.83525473</Feasibility>
+				<Gate />
+				<AV>0.85</AV>
+				<AC>0.77</AC>
+				<PR>0.62</PR>
+				<UI>0.85</UI>
+				<Parent>1</Parent>
+				<AVHistory>(0.55,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.85,90)</UIHistory>
+			</AttackNode>
+		</AttackNode>
+		<AttackNode>
+			<ID>2</ID>
+			<NodeType>Intermediate</NodeType>
+			<Name>Compromise ICAS 3 IVI ECU</Name>
+			<Description>Compromise the ICAS 3 IVI ECU to manipulate vehicle infotainment system functionality.</Description>
+			<Feasibility>2.83525473</Feasibility>
+			<Gate>AND</Gate>
+			<AV>0.85</AV>
+			<AC>0.77</AC>
+			<PR>0.62</PR>
+			<UI>0.85</UI>
+			<Parent>0</Parent>
+			<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+			<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+			<PRHistory>(0.27,0),(0.27,30),(0.85,60),(0.62,90)</PRHistory>
+			<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+			<AttackNode>
+				<ID>2.1</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Send Malicious API Calls</Name>
+				<Description>Send unauthorized REST API calls to the ICAS 3 IVI ECU.</Description>
+				<Feasibility>2.83525473</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.77</AC>
+				<PR>0.62</PR>
+				<UI>0.85</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.85,60),(0.62,90)</PRHistory>
+				<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>2.1.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Denial of Service (DoS)</Name>
+					<Description>Crash the ICAS 3 IVI ECU by sending crafted requests that overload the system.</Description>
+					<Feasibility>2.83525473</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.77</AC>
+					<PR>0.62</PR>
+					<UI>0.85</UI>
+					<Parent>2.1</Parent>
+					<AVHistory>(0.55,0),(0.55,30),(0.55,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.77,0),(0.44,30),(0.77,60),(0.44,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.62,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.1.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Spoof Volume Commands</Name>
+					<Description>Send REST API calls to spoof volume setting commands, turning audio volume to maximum.</Description>
+					<Feasibility>2.83525473</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.77</AC>
+					<PR>0.62</PR>
+					<UI>0.85</UI>
+					<Parent>2.1</Parent>
+					<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.44,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.62,90)</PRHistory>
+					<UIHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+			<AttackNode>
+				<ID>2.2</ID>
+				<NodeType>Intermediate</NodeType>
+				<Name>Bypass Access Control</Name>
+				<Description>Bypass or exploit access control vulnerabilities in the ICAS 3 IVI ECU to execute unauthorized actions.</Description>
+				<Feasibility>2.83525473</Feasibility>
+				<Gate>OR</Gate>
+				<AV>0.85</AV>
+				<AC>0.77</AC>
+				<PR>0.62</PR>
+				<UI>0.85</UI>
+				<Parent>2</Parent>
+				<AVHistory>(0.85,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+				<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+				<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+				<UIHistory>(0.62,0),(0.62,30),(0.62,60),(0.62,90)</UIHistory>
+				<AttackNode>
+					<ID>2.2.1</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Exploit CWE-284 Vulnerability</Name>
+					<Description>Exploit the CWE-284 access control vulnerability to manipulate ICAS 3 IVI ECU.</Description>
+					<Feasibility>2.83525473</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.77</AC>
+					<PR>0.62</PR>
+					<UI>0.85</UI>
+					<Parent>2.2</Parent>
+					<AVHistory>(0.2,0),(0.85,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.27,0),(0.27,30),(0.62,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.62,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+				<AttackNode>
+					<ID>2.2.2</ID>
+					<NodeType>Leaf</NodeType>
+					<Name>Manipulate ICAS 3 IVI ECU</Name>
+					<Description>Manipulate ICAS 3 IVI ECU.</Description>
+					<Feasibility>2.83525473</Feasibility>
+					<Gate />
+					<AV>0.85</AV>
+					<AC>0.77</AC>
+					<PR>0.62</PR>
+					<UI>0.85</UI>
+					<Parent>2.2</Parent>
+					<AVHistory>(0.2,0),(0.55,30),(0.85,60),(0.85,90)</AVHistory>
+					<ACHistory>(0.44,0),(0.77,30),(0.77,60),(0.77,90)</ACHistory>
+					<PRHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</PRHistory>
+					<UIHistory>(0.62,0),(0.85,30),(0.85,60),(0.85,90)</UIHistory>
+				</AttackNode>
+			</AttackNode>
+		</AttackNode>
+	</AttackNode>
+</AttackTree>
